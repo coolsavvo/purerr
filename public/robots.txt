@@ -1,0 +1,9 @@
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Sitemap location (update the domain once you set one)
+Sitemap: https://purerr.vercel.app/sitemap.xml
+
+# Disallow nothing by default — PureRR is a public marketing site.
+# Authenticated app pages are handled by Supabase, not the public site.

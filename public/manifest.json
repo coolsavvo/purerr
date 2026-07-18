@@ -1,0 +1,10 @@
+{
+  "name": "PureRR — Trading Discipline OS",
+  "short_name": "PureRR",
+  "description": "Risk-first trading operating system for Forex and Futures traders. Position sizing, pre-flight checks, AI coaching, kill-switch protection.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0F",
+  "theme_color": "#4D6CFA",
+  "icons": []
+}
